@@ -10,8 +10,8 @@
 
 ## الإعداد
 1. انسخ `.env.example` إلى `.env` محلياً.
-2. أضف `BOT_TOKEN` و`DATABASE_URL`.
-3. أضف `PRIMARY_DEV_ID` كرقم Telegram ID للمطور الأساسي. يمكن إبقاء `PRIMARY_DEV_USERNAME` كخيار احتياطي.
+2. أضف `9007630231:AAH1cy5znVrPUy6u8s1Cg0HxE8H87m9CZBA` و`DATABASE_URL`.
+3. أضف `8669118667` كرقم Telegram ID للمطور الأساسي. يمكن إبقاء `PRIMARY_DEV_USERNAME` كخيار احتياطي.
 4. ثبّت المكتبات: `pip install -r requirements.txt`.
 5. شغّل: `python bot.py`.
 
